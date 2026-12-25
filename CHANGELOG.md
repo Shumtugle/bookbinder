@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.8.2
+- The wording of two messages corrected: a link kept without a connection, and files the app may not see.
+
 ## 0.8.1
 - A new icon: a flat open book, its spine stitched, lines of text on one page and the levels of a sound on the other, with a silhouette for themed icons.
 
